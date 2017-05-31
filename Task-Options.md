@@ -1,4 +1,4 @@
-Extracted from https://github.com/adzerk-oss/boot-reload/blob/master/src/adzerk/boot_reload.clj#L99
+Extracted from [boot_reload.clj#L99](https://github.com/adzerk-oss/boot-reload/blob/master/src/adzerk/boot_reload.clj#L99)
 
 
 short | long               | name      | type      | description
